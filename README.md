@@ -49,17 +49,5 @@ The notebook expects a dataset with at least these columns:
   - Final accuracy: `≈ 0.948`
   - Misclassifications: `42 out of 803`
 
-### How to Run
-1. Download `weatherHistory.csv`.
-2. Put the file somewhere on your computer (any location is fine).
-3. Open `Weather Forecasting & Temperature Prediction.ipynb`.
-4. Update the notebook’s CSV load line to point to your local file path (the notebook currently uses a hardcoded Windows path).
-5. Run the notebook top-to-bottom.
 
-### Suggested Portfolio Assets
-Screenshots for GitHub (optional) that match the notebook include:
-- Time series plot of daily temperature
-- ETS vs ARIMA forecast comparison plot
-- Residual/error plot(s)
-- KNN classification performance (accuracy + best K)
 
